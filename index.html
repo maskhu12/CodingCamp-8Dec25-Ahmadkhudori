@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ToDo ahmad khudori</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>ToDo - Ahmad Khudori</h1>
+    <p class="muted">tombol mode malam dan dibawah</p>
+    <div class="theme-toggle-wrapper">
+      <button id="theme-toggle" class="theme-btn"></button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Form -->
+    <section class="card form-card">
+      <h2>Buat Tugas Baru</h2>
+
+      <form id="todo-form" novalidate>
+        <div class="form-row">
+          <label for="todo-input">Tugas</label>
+          <input id="todo-input" type="text" placeholder="Contoh: Kerjakan laporan" />
+          <small class="error" id="todo-error"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="date-input">Tanggal</label>
+          <input id="date-input" type="date" />
+          <small class="error" id="date-error"></small>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn" type="submit">Tambah</button>
+          <button class="btn ghost" id="clear-btn" type="button">Bersihkan Semua</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- List -->
+    <section class="card list-card">
+      <h2>Daftar Tugas</h2>
+
+      <ul id="todo-list" class="todo-list"></ul>
+      <p id="empty-msg" class="empty muted">Belum ada tugas. Tambah tugas di atas.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <small>Poerty of - CodingCamp 2025</small>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
